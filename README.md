@@ -21,3 +21,5 @@ For using your own font styles install this on your server and configure the xro
 
 [ShellSettings]
 * set path to inkscape
+
+**Official status:** Officially Deprecated for Exponential 6.
